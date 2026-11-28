@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode: per-user state and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets (never commit)
+.env
+*.pem
+
+# Later, for the AWS phase
+node_modules/
+cdk.out/
+.terraform/
+*.tfstate*
