@@ -39,6 +39,12 @@ The owner is new to iOS/Swift/Xcode. The goal is to learn **software architectur
 - The timer state machine (idle, ready, running, stopped, with debouncing and optional inspection
   time) is a **pure, testable type**: per-frame inputs (hands present/absent + timestamp) in,
   state changes and times out.
+- Pipeline: `FrameSource` (live camera / file replay) → `Frame` (pixels + timestamp) →
+  `HandDetector` → `ZoneOccupancy` (timestamp + one Bool per zone; no confidence for now) →
+  `TimerStateMachine` → `TimerEvent` → pipeline → UI/storage. Protocols only where there are two
+  real implementations (`FrameSource`, `HandDetector`); the state machine is a plain struct.
+  Detection and the state machine run on the capture queue; only small value types hop to the
+  main actor.
 - Local storage: SwiftData. Charts framework for graphs. Stats (ao5/ao12/ao100) in plain Swift.
   Scrambles start as random-move; random-state (Kociemba) can wait.
 
@@ -54,7 +60,8 @@ The owner is new to iOS/Swift/Xcode. The goal is to learn **software architectur
 ```
 VisionTimer/        app target (Xcode synchronized folder; files on disk are in the target)
   Capture/          camera session
-  Detection/        zone logic, state machine
+  Detection/        HandDetector implementations (zone differencing, Vision hand pose)
+  Timing/           pure TimerStateMachine and its event types
   Storage/          SwiftData models
   Views/            SwiftUI
   Sync/             (later) network + AWS sync layer, separate module

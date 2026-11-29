@@ -60,7 +60,8 @@ front camera to watch the table, replacing a Stackmat timer pad and saving table
 VisionTimer.xcodeproj
 VisionTimer/        app source (Xcode synchronizes this folder with the target)
   Capture/          camera session            (planned)
-  Detection/        zone logic, state machine (planned)
+  Detection/        hand detectors            (planned)
+  Timing/           timer state machine       (planned)
   Storage/          SwiftData models          (planned)
   Views/            SwiftUI                   (planned)
   Sync/             network and AWS sync      (planned, separate module)
