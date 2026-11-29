@@ -89,6 +89,13 @@ infra/              (later) infrastructure-as-code, outside the Xcode project
 5. Solve mode experiment.
 6. AWS sync (later, see below).
 
+## Reminders / deferred ideas
+
+- Inspection time (Stackmat-style 15 s): skipped for now. Remind me later; it should be a new
+  state in the state machine's enum.
+- Flicker handling: the state machine resets strictly when a hand leaves while arming. If detector
+  noise needs smoothing, add a separate debouncer between detector and state machine, not inside it.
+
 ## Later: AWS sync
 
 Only after the timer and local storage work. SwiftData stays the source of truth; sync runs in the
