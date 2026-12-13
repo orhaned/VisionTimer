@@ -20,6 +20,8 @@ The owner is new to iOS/Swift/Xcode. The goal is to learn **software architectur
   messages, and push, telling me what you did in one line. Never use `--force`, rewrite history,
   or delete branches without asking.
 - Surface tradeoffs (e.g. when more reasoning effort or a heavier approach would help) and let me decide.
+- **Docs are plain.** Keep the README and other docs concise and factual. No AI-sounding phrasing
+  (e.g. "the minimum is a deliberate choice"); write "iPadOS 26 or later".
 
 ## Decisions already made
 
