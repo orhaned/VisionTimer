@@ -44,7 +44,7 @@ front camera to watch the table, replacing a Stackmat timer pad and saving table
 ## Requirements
 
 - Xcode 26 or later
-- iPad only, iPadOS 17 or later
+- iPad only, iPadOS 26 or later
 - A physical iPad. The Simulator has no camera. Developed on an iPad Air (M3).
 
 ## Running

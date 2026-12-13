@@ -23,7 +23,7 @@ The owner is new to iOS/Swift/Xcode. The goal is to learn **software architectur
 
 ## Decisions already made
 
-- iPad-only, Swift + SwiftUI, minimum iPadOS 17 (SwiftData needs 17+). Develop on a physical iPad
+- iPad-only, Swift + SwiftUI, minimum iPadOS 26. Develop on a physical iPad
   (the simulator has no camera).
 - Capture: AVFoundation `AVCaptureSession` + `AVCaptureVideoDataOutput`, sample buffer delegate on
   its own queue, `alwaysDiscardsLateVideoFrames` on. Front camera, 1080p, 60 fps with the frame
